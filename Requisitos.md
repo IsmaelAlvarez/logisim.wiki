@@ -11,4 +11,4 @@
 | Debe poder crearse un componente que genere voltaje con un switch (4)                      | Usuario           | SI                  |              |             |
 | Deben poder agregarse relojes (4)                                                          | Usuario           | SI                  |              |             |
 | Deben poder agregarse pulsores (4)                                                         | Usuario           | SI                  |              |             |
-| Deben poder agregarse                                                                     | Usuario           | NO                  | Restricción  |             |
+| El usuario debe poder construir el circuito arrastrando los componentes de la misma forma en que logisim lo hace actualmente (5)                                                                    | Usuario           | NO                  | Restricción  |             |
