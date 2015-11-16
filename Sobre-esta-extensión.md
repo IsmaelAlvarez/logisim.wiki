@@ -12,7 +12,7 @@ https://github.com/lawrancej/logisim
 
 ![](https://github.com/m4droid/logisim/blob/mockup/wiki-canvas.png)
 
-### Sobre el código fuente:
+### Sobre el código desarrollado:
 * Actualmente la extension cuenta con dos paquetes adicionales
 * El impacto sobre el codigo original ha sido mínimo (solo se han agregado nuevos metodos, no se ha reemplazado o borrado código original)
 
