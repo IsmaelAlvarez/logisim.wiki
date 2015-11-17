@@ -1,3 +1,5 @@
+* Para mas información: [Documento de Requisitos 11-11-2015](https://github.com/m4droid/logisim/raw/mockup/Tablasderequisitos.pdf)
+
 | N° Issue |                                         Requisito                                         | Tipo de Requisito | Funcional (si o no) | No funcional | Comentarios |
 |:--------:|-----------------------------------------------------------------------------------------|:-----------------:|:-------------------:|:------------:|:-----------:|
 |     1    | El usuario debe poder crear un nuevo protoboard mediante una interfaz (1)                 |      usuario      |          SI         |              |             |
