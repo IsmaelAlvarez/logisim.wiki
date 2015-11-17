@@ -9,6 +9,6 @@
 |     7    | Debe poder agregarse un componente que genere voltaje, a la interfaz de diseño del circuito.(4)                      |      usuario      |          SI         |              |             |
 |     8    | Debe poder agregarse componentes reloj, a la interfaz de diseño del circuito.(4)                                                          |      usuario      |          SI         |              |             |
 |     9    | Debe poder agregarse pulsadores (switches), a la interfaz de diseño del circuito.(4)                                                         |      usuario      |          SI         |              |             |
-|    10    | El usuario debe poder construir el circuito arrastrando los componentes de la misma forma en que logisim lo hace actualmente|      usuario      |          NO         |  Restricción |             |
-|    11    | La interfaz debe ser simple y permitir al usuario construir el circuito de forma sencilla|      usuario      |          NO         |  Calidad     |             |
+|    10    | El usuario debe poder construir el circuito arrastrando los componentes de la misma forma en que logisim lo hace actualmente.(5)|      usuario      |          NO         |  Restricción |             |
+|    11    | La interfaz debe ser simple y permitir al usuario construir el circuito de forma sencilla.(5)|      usuario      |          NO         |  Calidad     |             |
 |    12    | El sistema debe permitir importar un circuito hecho en la interfaz tradicional de logisim. |      usuario      |          SI         |             |             |
