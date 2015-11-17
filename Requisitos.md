@@ -9,4 +9,6 @@
 |     7    | Debe poder crearse un componente que genere voltaje con un switch(4)                      |      usuario      |          SI         |              |             |
 |     8    | deben poder agregarse relojes(4)                                                          |      usuario      |          SI         |              |             |
 |     9    | deben poder agregarse pulsores(4)                                                         |      usuario      |          SI         |              |             |
-|    10    | deben poder agregarse                                                                     |      usuario      |          NO         |  Restricción |             |
+|    10    | el usuario debe poder construir el circuito arrastrando componentes   |      usuario      |          NO         |  Restricción |             |
+|    11    | La interfaz debe ser simple                                           |      usuario      |          NO         |  Calidad     |             |
+|    12    | El sistema debe permitir importar un circuito                                             |      usuario      |          SI         |             |             |
