@@ -1,4 +1,4 @@
-* Para mas información: [Documento de Requisitos 11-11-2015](https://github.com/m4droid/logisim/raw/mockup/Tablasderequisitos.pdf)
+* Para mas información: [Documento de Requisitos 11-11-2015](https://github.com/m4droid/logisim/raw/logic/Tablasderequisitosfinal.pdf)
 
 | N° Issue |                                         Requisito                                         | Tipo de Requisito | Funcional (si o no) | No funcional | Comentarios |
 |:--------:|-----------------------------------------------------------------------------------------|:-----------------:|:-------------------:|:------------:|:-----------:|
