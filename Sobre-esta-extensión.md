@@ -7,13 +7,13 @@ https://github.com/lawrancej/logisim
 
 * Nuevo menu:
 
-![](https://github.com/m4droid/logisim/blob/mockup/wiki-menu.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki-canvas.png)
 * Ejemplo de uso:
 
-![](https://github.com/m4droid/logisim/blob/mockup/wiki-canvas.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki-menu.png)
 
 ### Sobre el código desarrollado:
 * Actualmente la extension cuenta con dos paquetes adicionales
 * El impacto sobre el codigo original ha sido mínimo (solo se han agregado nuevos metodos, no se ha reemplazado o borrado código original)
 
-![](https://github.com/m4droid/logisim/blob/mockup/wiki-package_explorer.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki-package_explorer.png)
