@@ -1,7 +1,10 @@
 El build script reconoce los siguientes comandos:
+	./gradlew eclipse    # Genera configuración para Eclipse
 
-	./gradlew build      # Build application jar
-	./gradlew eclipse    # Build Eclipse configuration
-	./gradlew createExe  # Build logisim executable
-	./gradlew run        # Run logisim from gradle
-	./gradlew sonar      # Examine problems using Sonar
+	./gradlew build      # Crea archivo JAR de la aplicación
+	./gradlew createExe  # Genera archivo executable para Windows
+	
+	./gradlew run        # Ejecuta Logisim desde el terminal
+
+	./gradlew test       # Ejecuta los tests del proyecto
+	./gradlew cobertura  # Genera reporte del test coverage del proyecto
