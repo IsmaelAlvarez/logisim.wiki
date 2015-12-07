@@ -8,6 +8,8 @@ El proyecto se encuentra actualmente en etapa de desarrollo.
 [Requisitos](https://github.com/m4droid/logisim/wiki/Requisitos)
 
 [Sobre esta extensión](https://github.com/m4droid/logisim/wiki/Sobre-esta-extensión)
+    [Componentes](https://github.com/m4droid/logisim/wiki/Componentes)
+    [Datasheet](https://github.com/m4droid/logisim/wiki/Datasheet)
 
 [Integrantes](https://github.com/m4droid/logisim/wiki/Integrantes)
 
