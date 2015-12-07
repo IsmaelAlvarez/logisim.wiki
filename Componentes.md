@@ -1,34 +1,46 @@
-#
-![menu](https://github.com/m4droid/logisim/raw/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/gui_wiki.png)
-* ### Protoboard
+### Componentes
+
+
+* Protoboard
+
 ![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_breadboard_wiki.png)
 
-* ### Generador de voltaje
+* Generador de voltaje
+
 ![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_generator_wiki.png)
 
-* ### Resistencia 
+* Resistencia 
+
 ![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_resistencia_wiki.png)
 
-* ### Led
+* Led
+
 ![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_led_wiki.png)
 
-* ### Switch
+* Switch
+
 ![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_switch_wiki.png)
 
-* ### Reloj
+* Reloj
+
 ![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_clk_wiki.png)
 
-* ### Flip-Flop
+* FLIP-FLOP
+
 ![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_flipflop_wiki.png)
 
-* ### NOT
+* NOT
+
 ![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_not_wiki.png)
 
-* ### AND
+* AND
+
 ![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_and_wiki.png)
 
-* ### OR
+* OR
+
 ![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_or_wiki.png)
 
-* ### NAND
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_nand_wiki.png )
+* NAND
+
+![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_nand_wiki.png)
