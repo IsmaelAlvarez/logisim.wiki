@@ -11,4 +11,3 @@ El proyecto se encuentra actualmente en etapa de desarrollo.
     * [Datasheet](https://github.com/m4droid/logisim/wiki/Datasheet)
 * [Integrantes](https://github.com/m4droid/logisim/wiki/Integrantes)
 * [Como compilar?](https://github.com/m4droid/logisim/wiki/Como-compilar%3F)
-[Como compilar?](https://github.com/m4droid/logisim/wiki/Como-compilar%3F)
