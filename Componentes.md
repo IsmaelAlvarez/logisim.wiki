@@ -3,44 +3,44 @@
 
 * Protoboard
 
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_breadboard_wiki.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/component_breadboard_wiki.png)
 
 * Generador de voltaje
 
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_generator_wiki.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/component_generator_wiki.png)
 
 * Resistencia 
 
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_resistencia_wiki.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/component_resistencia_wiki.png)
 
 * Led
 
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_led_wiki.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/component_led_wiki.png)
 
 * Switch
 
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_switch_wiki.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/component_switch_wiki.png)
 
 * Reloj
 
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_clk_wiki.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/component_clk_wiki.png)
 
-* FLIP-FLOP
+* FLIP-FLOP ([datasheet](https://github.com/m4droid/logisim/wiki/Datasheet#flip-flop))
 
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_flipflop_wiki.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/component_flipflop_wiki.png)
 
-* NOT
+* NOT ([datasheet](https://github.com/m4droid/logisim/wiki/Datasheet#not))
 
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_not_wiki.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/component_not_wiki.png)
 
-* AND
+* AND ([datasheet](https://github.com/m4droid/logisim/wiki/Datasheet#and))
 
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_and_wiki.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/component_and_wiki.png)
 
-* OR
+* OR ([datasheet](https://github.com/m4droid/logisim/wiki/Datasheet#or))
 
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_or_wiki.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/component_or_wiki.png)
 
-* NAND
+* NAND ([datasheet](https://github.com/m4droid/logisim/wiki/Datasheet#nand))
 
-![](https://github.com/m4droid/logisim/blob/3afb8854998e4c65674f7294d6361a103a664c88/wiki_images/component_nand_wiki.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/component_nand_wiki.png)
