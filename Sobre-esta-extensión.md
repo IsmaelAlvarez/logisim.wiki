@@ -3,17 +3,22 @@
 https://github.com/lawrancej/logisim
 
 ### Avance actual
-* El proyecto actualmente implementa la componente protoboard (breadboard) gráficamente y en funcionalidad, mientras que el resto de las componentes solo se ha implementado en su interfaz gráfica
+* El proyecto actualmente implementa todas las [componentes](https://github.com/m4droid/logisim/wiki/Componentes) gráficamente y en funcionalidad, exceptuando la resistencia
+la cual sólo esta implementada gráficamente.
 
 * Nuevo menu:
 
-![](https://github.com/m4droid/logisim/blob/master/wiki-canvas.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/gui_wiki.png)
 * Ejemplo de uso:
 
-![](https://github.com/m4droid/logisim/blob/master/wiki-menu.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/ejemplo_de_uso_wiki.png)
 
 ### Sobre el código desarrollado:
 * Actualmente la extension cuenta con dos paquetes adicionales
-* El impacto sobre el codigo original ha sido mínimo (solo se han agregado nuevos metodos, no se ha reemplazado o borrado código original)
+* El impacto sobre el codigo original ha sido mínimo (se mantienen completamente las funcionalidades anteriores de logisim)
 
-![](https://github.com/m4droid/logisim/blob/master/wiki-package_explorer.png)
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/package_test_wiki.png)
+
+* Todas las nuevas componentes cuentan con sus respectivos Test
+
+![](https://github.com/m4droid/logisim/blob/master/wiki_images/package_test_wiki.png)
