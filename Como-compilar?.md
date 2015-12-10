@@ -1,4 +1,5 @@
 El build script reconoce los siguientes comandos:
+
 	./gradlew eclipse    # Genera configuración para Eclipse
 
 	./gradlew build      # Crea archivo JAR de la aplicación
