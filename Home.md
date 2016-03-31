@@ -5,9 +5,9 @@ Esta extensión pretende proveer al usuario de herramientas que le permitan simu
 El proyecto se esta desarrollando de manera de tener plena compatibilidad con las funcionalidades anteriores de Logisim.
 El proyecto se encuentra actualmente en etapa de desarrollo.
 
-* [Requisitos](https://github.com/m4droid/logisim/wiki/Requisitos)
-* [Sobre esta extensión](https://github.com/m4droid/logisim/wiki/Sobre-esta-extensión)
-    * [Componentes](https://github.com/m4droid/logisim/wiki/Componentes)
-    * [Datasheet](https://github.com/m4droid/logisim/wiki/Datasheet)
-* [Integrantes](https://github.com/m4droid/logisim/wiki/Integrantes)
-* [Como compilar?](https://github.com/m4droid/logisim/wiki/Como-compilar%3F)
+* [Requisitos](https://github.com/IamaelAlvarez/logisim/wiki/Requisitos)
+* [Sobre esta extensión](https://github.com/IsmaelAlvarez/logisim/wiki/Sobre-esta-extensión)
+    * [Componentes](https://github.com/IsmaelAlvarez/logisim/wiki/Componentes)
+    * [Datasheet](https://github.com/IsmaelAlvarez/logisim/wiki/Datasheet)
+* [Integrantes](https://github.com/IsmaelAlvarez/logisim/wiki/Integrantes)
+* [Como compilar?](https://github.com/IsmaelAlvarez/logisim/wiki/Como-compilar%3F)
