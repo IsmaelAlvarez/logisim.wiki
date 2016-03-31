@@ -3,7 +3,7 @@
 https://github.com/lawrancej/logisim
 
 ### Avance actual
-* El proyecto actualmente implementa todas las [componentes](https://github.com/m4droid/logisim/wiki/Componentes) gráficamente y en funcionalidad, exceptuando la resistencia
+* El proyecto actualmente implementa todas las [componentes](https://github.com/IsmaelAlvarez/logisim/wiki/Componentes) gráficamente y en funcionalidad, exceptuando la resistencia
 la cual sólo esta implementada gráficamente.
 
 * Nuevo menu:
