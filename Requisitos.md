@@ -102,7 +102,7 @@
 | Fuente | Cliente |
 | Prioridad | Deseable |
 | Estabilidad | Transable |
-| Fecha Actualización | 31-Mar-2016 13:29:00 |
+| Fecha Actualización | 5-Abr-2016 13:14:00 |
 | Estado | No cumple |
 | Incremento | 0 |
 | Tipo | Funcional |
