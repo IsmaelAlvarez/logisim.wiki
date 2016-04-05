@@ -40,8 +40,8 @@
 |----|-------------------------------|
 | Descripción | Debe poder agregarse a la interfaz de diseño de circuito un capacitor eléctrico. |
 | Fuente | Cliente |
-| Prioridad | Crítica |
-| Estabilidad | Alta |
+| Prioridad | Deseable |
+| Estabilidad | Transable |
 | Fecha Actualización | 31-Mar-2016 13:27:00 |
 | Estado | No cumple |
 | Incremento | 0 |
@@ -52,8 +52,8 @@
 |----|-------------------------------|
 | Descripción | Debe poder agregarse a la interfaz de diseño de circuito un chip integrado 555. |
 | Fuente | Cliente |
-| Prioridad | Crítica |
-| Estabilidad | Alta |
+| Prioridad | Deseable |
+| Estabilidad | Transable |
 | Fecha Actualización | 31-Mar-2016 13:28:00 |
 | Estado | No cumple |
 | Incremento | 0 |
@@ -64,8 +64,8 @@
 |----|-------------------------------|
 | Descripción | Debe poder agregarse a la interfaz de diseño de circuito un contador síncrono |
 | Fuente | Cliente |
-| Prioridad | Crítica |
-| Estabilidad | Alta |
+| Prioridad | Deseable |
+| Estabilidad | Transable |
 | Fecha Actualización | 31-Mar-2016 13:28:00 |
 | Estado | No cumple |
 | Incremento | 0 |
@@ -76,8 +76,8 @@
 |----|-------------------------------|
 | Descripción | Debe poder agregarse a la interfaz de diseño de circuito un contador asíncrono |
 | Fuente | Cliente |
-| Prioridad | Crítica |
-| Estabilidad | Alta |
+| Prioridad | Deseable |
+| Estabilidad | Transable |
 | Fecha Actualización | 31-Mar-2016 13:28:00 |
 | Estado | No cumple |
 | Incremento | 0 |
@@ -88,8 +88,20 @@
 |----|-------------------------------|
 | Descripción | Debe poder agregarse a la interfaz de diseño de circuito un display alfanumérico |
 | Fuente | Cliente |
-| Prioridad | Crítica |
-| Estabilidad | Alta |
+| Prioridad | Deseable |
+| Estabilidad | Transable |
+| Fecha Actualización | 31-Mar-2016 13:29:00 |
+| Estado | No cumple |
+| Incremento | 0 |
+| Tipo | Funcional |
+| Tipo de usuario asociado | Escolar |
+
+| RU09 | Corregir bugs existentes |
+|----|-------------------------------|
+| Descripción | Deben corregirse los bugs especificados en RSx |
+| Fuente | Cliente |
+| Prioridad | Deseable |
+| Estabilidad | Transable |
 | Fecha Actualización | 31-Mar-2016 13:29:00 |
 | Estado | No cumple |
 | Incremento | 0 |
