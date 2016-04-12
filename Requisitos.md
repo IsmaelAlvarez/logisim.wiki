@@ -1,7 +1,7 @@
 
 | RU01 | Soportar distintas entradas |
 |----|-------------------------------|
-| Descripción | El protoboard soporta una entrada variable de voltaje. |
+| Descripción | El protoboard soporta una entrada de voltaje entera entre 4V y 20V. |
 | Fuente | Cliente |
 | Prioridad | Crítica |
 | Estabilidad | Alta |
