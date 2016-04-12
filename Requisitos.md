@@ -107,3 +107,27 @@
 | Incremento | 0 |
 | Tipo | Funcional |
 | Tipo de usuario asociado | Escolar |
+
+| RU10 | Estabilidad de la aplicación |
+|----|-------------------------------|
+| Descripción | La aplicación debe ser estable en su uso y robusta a posibles fallas para evitar que se cierre por errores |
+| Fuente | Cliente |
+| Prioridad | Crítico |
+| Estabilidad | Intransable |
+| Fecha Actualización | 12-Abr-2016 12:35:00 |
+| Estado | No cumple |
+| Incremento | 0 |
+| Tipo | Calidad |
+| Tipo de usuario asociado | Escolar |
+
+| RU11 | Uso de voltaje continuo y en el rango 4V a 20V |
+|----|-------------------------------|
+| Descripción | Los nuevos componentes y el circuito deben operar con voltaje continuo entre el rango de 4V a 20V |
+| Fuente | Cliente |
+| Prioridad | Crítico |
+| Estabilidad | Intransable |
+| Fecha Actualización | 12-Abr-2016 12:35:00 |
+| Estado | No cumple |
+| Incremento | 0 |
+| Tipo | Restricción |
+| Tipo de usuario asociado | Escolar |
