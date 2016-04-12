@@ -14,7 +14,7 @@
 
 | RU02 | Soportar Modo Simulación |
 |----|-------------------------------|
-| Descripción | El protoboard soporta la opción de aplicar el circuito pero sin hacer efectivas las posibles fallas. En su lugar destaca los errores. |
+| Descripción | El protoboard soporta la opción de aplicar el circuito pero sin hacer efectivas las posibles fallas. En su lugar destaca los siguientes errores: entradas de voltaje, componentes que se pueden quemar, falta de resistencias, no conexión del circuito. |
 | Fuente | Cliente |
 | Prioridad | Crítica |
 | Estabilidad | Alta |
@@ -100,8 +100,8 @@
 |----|-------------------------------|
 | Descripción | Deben corregirse los bugs especificados en RSx |
 | Fuente | Cliente |
-| Prioridad | Deseable |
-| Estabilidad | Transable |
+| Prioridad | Crítico |
+| Estabilidad | Intransable |
 | Fecha Actualización | 5-Abr-2016 13:14:00 |
 | Estado | No cumple |
 | Incremento | 0 |
