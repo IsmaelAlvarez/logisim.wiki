@@ -1,7 +1,7 @@
 
 | RU01 | Soportar distintas entradas |
 |----|-------------------------------|
-| Descripción | El protoboard soporta una entrada de voltaje entera entre 4V y 20V. |
+| Descripción | El protoboard soporta una entrada de voltaje entera entre 4V y 20V, para así hacer un uso efectivo de las resistencias |
 | Fuente | Cliente |
 | Prioridad | Crítica |
 | Estabilidad | Alta |
